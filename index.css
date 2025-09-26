@@ -1,0 +1,1119 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.NavBar {
+  border-bottom: 1px solid rgb(170, 170, 170);
+  padding: 10px;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  background-color: white;
+  z-index: 1000;
+}
+
+.MenuBar {
+  border: 1px solid transparent;
+  display: flex;
+  justify-content: right;
+  align-items: center;
+}
+
+#Cross {
+  position: absolute;
+  opacity: 0;
+}
+
+.Cross {
+  border: 1px solid transparent;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.LoMi {
+  z-index: 11;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.LoMi img {
+  width: 100px;
+}
+
+.OneX,
+.TwoX,
+.ThreeX {
+  border: 1px solid black;
+  width: 17px;
+  z-index: 11;
+  cursor: pointer;
+  transition: 1s ease;
+}
+
+.MenuList {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  border: 1px solid transparent;
+  transition: 1s ease;
+  height: 0vh;
+  overflow: hidden;
+  visibility: hidden;
+  opacity: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#Cross:checked~.Cross+.MenuList {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  border: 1px solid transparent;
+  background-color: rgb(230, 230, 230);
+  transition: 1s ease;
+  overflow: hidden;
+  visibility: visible;
+  opacity: 1;
+}
+
+#Cross:checked~.Cross+.OneX {
+  transform: rotate(45deg);
+}
+
+#Cross:checked~.TwoX {
+  opacity: 0;
+}
+
+#Cross:checked~.ThreeX {
+  transform: rotate(-45deg);
+}
+
+.OneX,
+.TwoX,
+.ThreeX {
+  transition: all 1s ease;
+}
+
+.MenuUl {
+  border: 1px solid transparent;
+  list-style: none;
+  padding: 0;
+}
+
+.MenuLi {
+  font-weight: 500;
+  font-family: 'Roboto';
+  text-align: center;
+  margin: 50px auto 50px auto;
+}
+
+.MenuLi a {
+  text-decoration: none;
+  color: black;
+}
+
+.MenuLi div ul {
+  list-style: none;
+  padding: 0;
+  border: 1px solid transparent;
+  margin-top: 10px;
+}
+
+.MenuLi div ul li {
+  font-weight: 300;
+  margin-top: 3px;
+}
+
+.Pro,
+.Sol,
+.Sup {
+  border: 1px solid transparent;
+  height: 25px;
+  overflow: hidden;
+  transition: 1s ease;
+}
+
+
+.Pro:hover,
+.Sol:hover,
+.Sup:hover {
+  border: 1px solid transparent;
+  height: 150px;
+  overflow: hidden;
+  transition: 1s ease;
+  border-bottom: 1px solid rgb(151, 151, 151);
+}
+
+.MainMenu {
+  border: 1px solid transparent;
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+.MainMenu ul {
+  height: 100%;
+  width: 100%;
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  border: 1px solid transparent;
+}
+
+.MainMenu ul li {
+  display: flex;
+  align-items: center;
+  position: relative;
+  min-width: 150px;
+  padding: 10px;
+}
+
+.MainMenu ul li i {
+  position: relative;
+  top: 3px;
+  left: 3px;
+  font-size: 10px;
+}
+
+.MicrosoftE {
+  font-weight: 500;
+  font-size: 20px;
+  border-left: 2px solid black;
+  padding-left: 20px;
+}
+
+.MicroBlock {
+  border: 1px solid transparent;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px
+}
+
+.Products {
+  position: relative;
+  cursor: pointer;
+}
+
+.Solutions {
+  position: relative;
+  cursor: pointer;
+}
+
+.Support {
+  position: relative;
+  cursor: pointer;
+}
+
+.Products div,
+.Solutions div,
+.Support div {
+  position: absolute;
+  top: 100px;
+  left: 0;
+  width: auto;
+  border: 1px solid transparent;
+  font-family: 'Oswald';
+  background-color: rgb(207, 233, 255);
+  padding: 20px;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+  border-radius: 20px;
+}
+
+.Products:hover div,
+.Solutions:hover div,
+.Support:hover div {
+  opacity: 1;
+  visibility: visible;
+  background-color: rgb(207, 233, 255);
+  padding: 20px;
+  cursor: pointer;
+  border-radius: 20px;
+}
+
+.Ul {
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+
+
+@media (max-width: 450px) {
+  .FirstComponent {
+    width: 100vw;
+    height: 92vh;
+    background-image: url(https://microsoft.design/wp-content/uploads/2024/06/feature-17.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .LittleLine {
+    text-align: center;
+    color: rgb(255, 255, 255);
+    font-weight: 500;
+    font-size: 10px;
+  }
+
+  .Line {
+    text-align: center;
+    font-size: 18px;
+    font-family: 'Lato';
+    font-weight: 700;
+    color: rgb(255, 255, 255);
+    margin-top: 30px;
+  }
+
+  .ManyLines {
+    text-align: center;
+    margin: 30px auto 0px auto;
+    color: rgb(231, 231, 231);
+    width: 80%;
+  }
+
+  .Btns {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+  }
+
+  .Contact {
+    border: 2px solid rgb(8, 5, 24);
+    padding: 10px;
+    border-radius: 10px;
+    color: white;
+    background-color: rgba(251, 255, 200, 0.322);
+    cursor: pointer;
+    transition: 0.5 ease;
+  }
+
+  .Contact:hover {
+    background-color: rgb(8, 5, 24);
+    transition: 0.5 ease;
+  }
+
+  .Plans {
+    border: 1px solid transparent;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: rgb(8, 5, 24);
+    color: white;
+    cursor: pointer;
+  }
+}
+
+@media (min-width: 450px) and (max-width: 768px) {
+  .FirstComponent {
+    width: 100vw;
+    height: 100vh;
+    background-image: url(https://microsoft.design/wp-content/uploads/2024/06/feature-17.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .LittleLine {
+    text-align: center;
+    color: rgb(255, 255, 255);
+    font-weight: 500;
+  }
+
+  .Line {
+    text-align: center;
+    font-size: 50px;
+    font-family: 'Lato';
+    font-weight: 700;
+    color: rgb(255, 255, 255);
+    margin-top: 30px;
+  }
+
+  .ManyLines {
+    text-align: center;
+    margin: 30px auto 0px auto;
+    color: rgb(231, 231, 231);
+    width: 80%;
+  }
+
+  .Btns {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+  }
+
+  .Contact {
+    border: 2px solid rgb(8, 5, 24);
+    padding: 10px;
+    border-radius: 10px;
+    color: white;
+    background-color: rgba(251, 255, 200, 0.322);
+    cursor: pointer;
+    transition: 0.5 ease;
+  }
+
+  .Contact:hover {
+    background-color: rgb(8, 5, 24);
+    transition: 0.5 ease;
+  }
+
+  .Plans {
+    border: 1px solid transparent;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: rgb(8, 5, 24);
+    color: white;
+    cursor: pointer;
+  }
+
+}
+
+@media (min-width: 768px) {
+  .FirstComponent {
+    width: 100vw;
+    height: 100vh;
+    background-image: url(https://microsoft.design/wp-content/uploads/2024/06/feature-17.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .LittleLine {
+    text-align: center;
+    color: rgb(255, 255, 255);
+    font-weight: 500;
+  }
+
+  .Line {
+    text-align: center;
+    font-size: 50px;
+    font-family: 'Lato';
+    font-weight: 700;
+    color: rgb(255, 255, 255);
+    margin-top: 30px;
+  }
+
+  .ManyLines {
+    text-align: center;
+    margin: 30px auto 0px auto;
+    color: rgb(231, 231, 231);
+    width: 80%;
+  }
+
+  .Btns {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+  }
+
+  .Contact {
+    border: 2px solid rgb(8, 5, 24);
+    padding: 10px;
+    border-radius: 10px;
+    color: white;
+    background-color: rgba(251, 255, 200, 0.322);
+    cursor: pointer;
+    transition: 0.5 ease;
+  }
+
+  .Contact:hover {
+    background-color: rgb(8, 5, 24);
+    transition: 0.5 ease;
+  }
+
+  .Plans {
+    border: 1px solid transparent;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: rgb(8, 5, 24);
+    color: white;
+    cursor: pointer;
+  }
+
+}
+
+.DataBox {
+  border: 1px solid transparent;
+}
+
+.SecondComponent {
+  background-color: aliceblue;
+  overflow-x: hidden;
+}
+
+.SolTwo {
+  padding-top: 30px;
+  border: 1px solid transparent;
+}
+
+.Upper {
+  padding: 20px;
+}
+
+@media (max-width: 650px) {
+  .Trans {
+    font-size: 30px;
+    font-weight: 600;
+    font-family: 'Roboto';
+  }
+}
+
+@media (min-width: 650px) {
+  .Trans {
+    font-size: 50px;
+    font-weight: 600;
+    font-family: 'Roboto';
+  }
+}
+
+
+.Or {
+  border: 1px solid transparent;
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.Or li {
+  border: 1px solid transparent;
+  padding: 10px 25px 10px 25px;
+  border-radius: 20px;
+  margin: 5px;
+  background-color: rgb(227, 227, 227);
+  color: rgb(0, 0, 0);
+  font-family: 'Roboto';
+}
+
+.Or li:nth-child(1) {
+  background-color: black;
+  color: white;
+  font-family: 'Roboto';
+}
+
+
+.Pic {
+  width: 60vw;
+  position: relative;
+}
+
+.Pic img {
+  width: 100%;
+}
+
+.Name {
+  font-size: 25px;
+}
+
+.Line1 {
+  margin-top: 15px;
+  font-family: 'Lato';
+}
+
+.Pic {
+  margin: 15px auto 15px auto;
+}
+
+@media (max-width: 600px) {
+
+  .One,
+  .Two,
+  .Tree,
+  .Four,
+  .Five {
+    height: 60px;
+    overflow: hidden;
+    border-bottom: 1px solid rgb(171, 171, 171);
+    margin: 20px auto 20px auto;
+    width: 80vw;
+    cursor: pointer;
+  }
+
+  .One:hover,
+  .Two:hover,
+  .Tree:hover,
+  .Four:hover,
+  .Five:hover {
+    height: 500px;
+    overflow: hidden;
+    border-bottom: 1px solid rgb(171, 171, 171);
+    width: 60vw;
+    margin: 20px auto 20px auto;
+    cursor: pointer;
+    transition: 1s ease;
+  }
+
+}
+
+@media (min-width: 600px) {
+
+  .One,
+  .Two,
+  .Tree,
+  .Four,
+  .Five {
+    height: 60px;
+    overflow: hidden;
+    border-bottom: 1px solid rgb(171, 171, 171);
+    margin-top: 10px;
+    width: 60vw;
+    margin: 50px auto 50px auto;
+    cursor: pointer;
+    transition: 1s ease;
+  }
+
+  .One:hover,
+  .Two:hover,
+  .Tree:hover,
+  .Four:hover,
+  .Five:hover {
+    height: 500px;
+    overflow: hidden;
+    border-bottom: 1px solid rgb(171, 171, 171);
+    width: 60vw;
+    margin: 50px auto 50px auto;
+    cursor: pointer;
+    transition: 1s ease;
+  }
+}
+
+
+
+@media (max-width: 1000px) {
+  .FrameCards {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  .cards {
+    border: 1px solid rgb(152, 152, 152);
+    position: relative;
+    width: 350px;
+    border-radius: 20px;
+    margin-top: 20px;
+  }
+
+  .FirstImA,
+  .SecondImA,
+  .ThirdImA,
+  .FourthImA {
+    width: 95%;
+    border: 1px solid transparent;
+    height: 270px;
+    margin: 10px auto;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+  }
+
+  .FirstImA {
+    background-image: url(https://www.microsoft.com/en-us/microsoft-365/blog/wp-content/uploads/sites/2/2023/03/M365Copilot_HeroBanner_Apps_BLOG-FEATURE.jpg);
+  }
+
+  .SecondImA {
+    background-image: url(https://pub-c2c1d9230f0b4abb9b0d2d95e06fd4ef.r2.dev/2024/05/header.jpg);
+  }
+
+  .ThirdImA {
+    background-image: url(https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/390242-1upcard-aibusinessresources-656x526?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=1328&hei=996&qlt=100&fit=constrain);
+  }
+
+  .FourthImA {
+    background-image: url(https://media.licdn.com/dms/image/v2/D4D10AQGdhqiMcoEovQ/image-shrink_800/image-shrink_800/0/1722312043333?e=2147483647&v=beta&t=j0UZ6o729mjySxxMe42Pkqn42A9Xh7zES6iw6wykwIQ);
+  }
+
+  .LittleBoy1,
+  .LittleBoy2,
+  .LittleBoy3,
+  .LittleBoy4 {
+    padding-left: 12px;
+    color: rgb(114, 114, 114);
+    font-size: 10px;
+  }
+
+  .HeadFirst,
+  .HeadSecond,
+  .HeadThird,
+  .HeadFourth {
+    text-align: center;
+    font-size: 18px;
+    margin: 10px auto 10px auto;
+    font-family: 'Roboto';
+    width: 80%;
+  }
+
+  .InfoOne,
+  .InfoTwo,
+  .InfoThree,
+  .InfoFour {
+    border: 1px solid transparent;
+    margin: 10px auto 10px auto;
+    font-family: 'Roboto';
+    text-align: center;
+    font-size: 13px;
+    width: 90%;
+  }
+
+  .BtnOne,
+  .BtnTwo,
+  .BtnThree,
+  .BtnFour {
+    width: 40%;
+    border: 1px solid transparent;
+    margin: 10px auto 20px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    background-color: black;
+    color: white;
+    font-family: 'Roboto';
+    font-weight: 400;
+    border-radius: 20px;
+  }
+
+}
+
+
+@media (min-width: 1000px) {
+  .FrameCards {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  .cards {
+    border: 1px solid rgb(152, 152, 152);
+    position: relative;
+    width: 80vw;
+    border-radius: 20px;
+    margin-top: 40px;
+  }
+
+  .FirstImA,
+  .SecondImA,
+  .ThirdImA,
+  .FourthImA {
+    width: 95%;
+    border: 1px solid transparent;
+    height: 270px;
+    margin: 10px auto;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+  }
+
+  .FirstImA {
+    background-image: url(https://www.microsoft.com/en-us/microsoft-365/blog/wp-content/uploads/sites/2/2023/03/M365Copilot_HeroBanner_Apps_BLOG-FEATURE.jpg);
+  }
+
+  .SecondImA {
+    background-image: url(https://pub-c2c1d9230f0b4abb9b0d2d95e06fd4ef.r2.dev/2024/05/header.jpg);
+  }
+
+  .ThirdImA {
+    background-image: url(https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/390242-1upcard-aibusinessresources-656x526?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=1328&hei=996&qlt=100&fit=constrain);
+  }
+
+  .FourthImA {
+    background-image: url(https://media.licdn.com/dms/image/v2/D4D10AQGdhqiMcoEovQ/image-shrink_800/image-shrink_800/0/1722312043333?e=2147483647&v=beta&t=j0UZ6o729mjySxxMe42Pkqn42A9Xh7zES6iw6wykwIQ);
+  }
+
+  .LittleBoy1,
+  .LittleBoy2,
+  .LittleBoy3,
+  .LittleBoy4 {
+    padding-left: 12px;
+    color: rgb(114, 114, 114);
+    font-size: 15px;
+  }
+
+  .HeadFirst,
+  .HeadSecond,
+  .HeadThird,
+  .HeadFourth {
+    text-align: center;
+    font-size: 22px;
+    margin: 10px auto 10px auto;
+    font-family: 'Roboto';
+    width: 70%;
+  }
+
+  .InfoOne,
+  .InfoTwo,
+  .InfoThree,
+  .InfoFour {
+    border: 1px solid transparent;
+    margin: 10px auto 10px auto;
+    font-family: 'Roboto';
+    text-align: center;
+    font-size: 16px;
+    width: 70%;
+  }
+
+  .BtnOne,
+  .BtnTwo,
+  .BtnThree,
+  .BtnFour {
+    width: 30%;
+    border: 1px solid transparent;
+    margin: 10px auto 20px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    background-color: black;
+    color: white;
+    font-family: 'Roboto';
+    font-weight: 400;
+    border-radius: 20px;
+  }
+
+}
+
+
+.LineSection {
+  width: 100vw;
+  border: 1px solid transparent;
+}
+
+.List {
+  border: 1px solid transparent;
+  list-style: none;
+  padding: 0;
+  position: relative;
+  display: flex;
+  justify-content: left;
+  flex-wrap: wrap;
+  gap: 20px
+}
+
+.List li:nth-child(1) {
+  border: 1px solid transparent;
+  width: 120px;
+  text-align: center;
+  padding: 4px 8px;
+  border-radius: 20px;
+  background-color: black;
+  color: white;
+  font-family: 'Lato';
+}
+
+.List li {
+  border: 1px solid transparent;
+  width: 120px;
+  text-align: center;
+  padding: 4px 8px;
+  border-radius: 20px;
+  background-color: rgb(163, 163, 163);
+  color: white;
+  font-family: 'Lato';
+}
+
+
+@media (max-width: 1200px) {
+
+  .AllBlocks {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  .MicroDefend {
+    width: 80vw;
+    height: 350px;
+    background-image: url(https://www.mailmaster.co.th/public/upload/blog/mailmaster-in-th_613e075c82c53_o.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    background-position: center;
+    border-radius: 20px;
+  }
+
+  .FullMD {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: end;
+    flex-direction: column;
+    text-align: center;
+    border-radius: 20px;
+  }
+
+  .FullMD div:nth-child(1) {
+    color: rgb(255, 255, 255);
+    font-family: 'Lato';
+    font-weight: 500;
+    font-size: 20px;
+    margin-top: 20px;
+  }
+
+  .FullMD div:nth-child(2) {
+    color: rgb(255, 255, 255);
+    font-weight: 400;
+    font-family: 'Lato';
+    font-size: 15px;
+    margin-top: 20px;
+  }
+
+
+  .FullMD div:nth-last-child(1) {
+    width: 100px;
+    margin: 10px auto 10px auto;
+    background-color: black;
+    color: white;
+    font-family: 'Lato';
+    padding: 5px;
+    border-radius: 20px;
+  }
+}
+
+@media (min-width: 1200px) {
+
+  .AllBlocks {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  .MicroDefend {
+    width:  80vw;
+    height: 550px;
+    background-image: url(https://www.senseiprojectsolutions.com.au/wp-content/uploads/2025/03/Depositphotos_718174528_S.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    background-position: center;
+    border-radius: 20px;
+  }
+
+  .FullMD {
+    border: 1px solid rgb(176, 176, 176);   position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: end;
+    flex-direction: column;
+    text-align: center;
+    border-radius: 20px;
+  }
+
+  .FullMD div:nth-child(1) {
+    color: rgb(255, 255, 255);
+    font-family: 'Lato';
+    font-weight: 500;
+    font-size: 40px;
+    margin-top: 20px;
+  }
+
+  .FullMD div:nth-child(2) {
+    color: rgb(255, 255, 255);
+    font-weight: 400;
+    font-family: 'Lato';
+    font-size: 25px;
+    margin-top: 20px;
+  }
+
+
+  .FullMD div:nth-last-child(1) {
+    width: 100px;
+    margin: 10px auto 10px auto;
+    background-color: black;
+    color: white;
+    font-family: 'Lato';
+    padding: 5px;
+    border-radius: 20px;
+  }
+}
+
+
+.Cards1 {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+@media (max-width: 450px) {
+  .DataCard {
+    border: 1px solid rgb(215, 215, 215);
+    width: 350px; 
+    margin: 10px auto 10px auto;
+    border-radius: 20px;
+    box-shadow: 2px 2px 2px black;
+  }
+} 
+
+@media (min-width: 450px) {
+  .DataCard {
+    border: 1px solid rgb(215, 215, 215);
+    width: 400px; 
+    margin: 10px auto 10px auto;
+    border-radius: 20px;
+    box-shadow: 2px 2px 2px black;
+  }
+} 
+
+.Security i {
+  border: 1px solid transparent;
+  font-size: 30px;
+  margin-top: 10px;
+  padding-left: 10px; 
+  color: rgb(5, 5, 112);
+}
+
+.MainText {
+  font-size: 20px;
+  font-family: 'Roboto';
+  margin-top: 15px;
+  padding-left: 10px;
+}
+
+
+.MainData {
+  width: 90%;
+  padding-left: 12px;
+}
+
+.LM {
+  padding-left: 10px;
+  margin: 15px auto 15px auto;
+}
+
+
+
+.ToolCard {
+  border: 1px solid rgba(225, 225, 225, 0.637);
+  width: 400px;
+  margin: 20px auto 20px auto;  
+  padding: 10px;
+  border-radius: 20px;
+}
+
+.ImA img {
+  width: 20px;
+}
+
+.ImA {
+  border: 1px solid transparent;
+  padding: 4px 10px;
+}
+
+.First {
+  display: flex;
+  justify-content: left;
+  gap: 20px; 
+  padding-left: 10px;
+}
+  
+.Name div:nth-child(1) {
+  font-size: 14px;
+  font-family: 'Lato';
+}
+
+.Name div:nth-child(2) {
+  font-size: 18px;
+  font-family: 'Lato';
+  font-weight: 500;
+} 
+
+.second {
+  padding-left: 10px;
+  margin-top: 10px;
+  font-size:  18px;
+  font-family: 'Lato';
+  font-weight: 300;
+}
+
+.Three {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.Three i {
+  font-size: 15px;
+  color: rgb(255, 200, 0);
+}
+
+.LearnM {
+  font-size: 10px;
+}
+
+.Tools {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.Bo div:nth-child(1) {
+  border: 1px solid transparent;
+  padding-left: 20px;
+  font-size: 14px;
+  color: rgb(94, 94, 94);
+  margin: 20px auto 10px auto;
+  font-weight: 400;
+}
+
+.Bo div:nth-child(2) {
+  border: 1px solid transparent;
+  padding-left: 20px;
+  font-size: 30px;
+  font-weight: 500;
+}
+
+ 
+.Bo div:nth-child(3) {
+  border: 1px solid transparent;
+  padding-left: 20px;
+  font-weight: 300; 
+  font-size: 15px;
+  margin: 10px auto 10px auto;
+}
+
+
+.Last {
+  width: 100vw;
+  height: 100vh;
+  border: 1px solid; 
+  background-image: url(https://www.bleepstatic.com/content/hl-images/2022/10/13/microsoft-365-icons-header.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}

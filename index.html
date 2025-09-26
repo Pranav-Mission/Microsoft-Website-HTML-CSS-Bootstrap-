@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="index.css">
+  <title>Microsoft</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Abel&family=Acme&family=Afacad+Flux:wght@100..1000&family=Alfa+Slab+One&family=Anton&family=Arsenal+SC:ital,wght@0,400;0,700;1,400;1,700&family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Baumans&family=Bebas+Neue&family=Big+Shoulders:opsz,wght@10..72,100..900&family=Boldonse&family=Chango&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Dancing+Script:wght@400..700&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Federo&family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Fjalla+One&family=Galindo&family=Geist:wght@100..900&family=Gidole&family=Hind+Madurai:wght@300;400;500;600;700&family=Host+Grotesk:ital,wght@0,300..800;1,300..800&family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Italiana&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Jost:ital,wght@0,100..900;1,100..900&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Karla:ital,wght@0,200..800;1,200..800&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Livvic:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,900&family=Lobster&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Michroma&family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nabla&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=PT+Sans+Narrow:wght@400;700&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Paytone+One&family=Permanent+Marker&family=Phudu:wght@300..900&family=Pontano+Sans:wght@300..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prosto+One&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Rokkitt:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Sacramento&family=Saira+Condensed:wght@100;200;300;400;500;600;700;800;900&family=Scada:ital,wght@0,400;0,700;1,400;1,700&family=Shippori+Mincho+B1&family=Sigmar&family=Signika+Negative:wght@300..700&family=Sora:wght@100..800&family=Srisakdi:wght@400;700&family=Tajawal:wght@200;300;400;500;700;800;900&family=Teko:wght@300..700&family=Tinos:ital,wght@0,400;0,700;1,400;1,700&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+    rel="stylesheet">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Abel&family=Acme&family=Afacad+Flux:wght@100..1000&family=Alfa+Slab+One&family=Anton&family=Arsenal+SC:ital,wght@0,400;0,700;1,400;1,700&family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Baumans&family=Bebas+Neue&family=Big+Shoulders:opsz,wght@10..72,100..900&family=Boldonse&family=Chango&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Dancing+Script:wght@400..700&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Federo&family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Fjalla+One&family=Galindo&family=Geist:wght@100..900&family=Gidole&family=Hind+Madurai:wght@300;400;500;600;700&family=Host+Grotesk:ital,wght@0,300..800;1,300..800&family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Italiana&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Jost:ital,wght@0,100..900;1,100..900&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Karla:ital,wght@0,200..800;1,200..800&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Livvic:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,900&family=Lobster&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Michroma&family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nabla&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=PT+Sans+Narrow:wght@400;700&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Paytone+One&family=Permanent+Marker&family=Phudu:wght@300..900&family=Pontano+Sans:wght@300..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prosto+One&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Rokkitt:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Sacramento&family=Saira+Condensed:wght@100;200;300;400;500;600;700;800;900&family=Scada:ital,wght@0,400;0,700;1,400;1,700&family=Shippori+Mincho+B1&family=Sigmar&family=Signika+Negative:wght@300..700&family=Sora:wght@100..800&family=Srisakdi:wght@400;700&family=Tajawal:wght@200;300;400;500;700;800;900&family=Teko:wght@300..700&family=Tinos:ital,wght@0,400;0,700;1,400;1,700&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+    rel="stylesheet">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Abel&family=Acme&family=Afacad+Flux:wght@100..1000&family=Alfa+Slab+One&family=Anton&family=Arsenal+SC:ital,wght@0,400;0,700;1,400;1,700&family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Baumans&family=Bebas+Neue&family=Big+Shoulders:opsz,wght@10..72,100..900&family=Boldonse&family=Chango&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Dancing+Script:wght@400..700&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Federo&family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Fjalla+One&family=Galindo&family=Geist:wght@100..900&family=Gidole&family=Hind+Madurai:wght@300;400;500;600;700&family=Host+Grotesk:ital,wght@0,300..800;1,300..800&family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Italiana&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Jost:ital,wght@0,100..900;1,100..900&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Karla:ital,wght@0,200..800;1,200..800&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Livvic:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,900&family=Lobster&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Michroma&family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nabla&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=PT+Sans+Narrow:wght@400;700&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Paytone+One&family=Permanent+Marker&family=Phudu:wght@300..900&family=Pontano+Sans:wght@300..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prosto+One&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Rokkitt:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Sacramento&family=Saira+Condensed:wght@100;200;300;400;500;600;700;800;900&family=Scada:ital,wght@0,400;0,700;1,400;1,700&family=Shippori+Mincho+B1&family=Sigmar&family=Signika+Negative:wght@300..700&family=Sora:wght@100..800&family=Srisakdi:wght@400;700&family=Tajawal:wght@200;300;400;500;700;800;900&family=Teko:wght@300..700&family=Tinos:ital,wght@0,400;0,700;1,400;1,700&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+    rel="stylesheet">
+
+
+</head>
+
+<body>
+
+  <div class="container-fluid NavBar">
+    <div class="row d-flex d-lg-none">
+      <div class="col-3 LoMi">
+        <img src="https://static.cdnlogo.com/logos/m/14/microsoft.svg" alt="">
+      </div>
+      <div class="col-9 MenuBar">
+        <label for="Cross">
+          <input type="checkbox" id="Cross">
+          <div class="Cross">
+            <div class="OneX"></div>
+            <div class="TwoX"></div>
+            <div class="ThreeX"></div>
+          </div>
+          <div class="MenuList">
+            <ul class="MenuUl">
+              <li class="MenuLi">
+                <a href="https://www.apple.com/">Home</a>
+              </li>
+              <li class="MenuLi Pro"><a href="">Products</a>
+                <div>
+                  <ul>
+                    <li>For home</li>
+                    <li>For business</li>
+                    <li>For enterprise</li>
+                  </ul>
+                </div>
+              </li>
+              <li class="MenuLi Sol"><a href="">Solutions</a>
+                <div>
+                  <ul>
+                    <li>Cloud endpoints</li>
+                    <li>Secure productivity</li>
+                    <li>Forntline worker productivity</li>
+                  </ul>
+                </div>
+              </li>
+              <li class="MenuLi Sup"><a href="">Support</a>
+                <div>
+                  <ul>
+                    <li>For home</li>
+                    <li>For business</li>
+                    <li>For enterprise</li>
+                  </ul>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </label>
+      </div>
+    </div>
+
+    <div class="row d-none d-lg-flex">
+      <div class="col-2 LoMi">
+        <img src="https://static.cdnlogo.com/logos/m/14/microsoft.svg" alt="">
+      </div>
+      <div class="col-8 MainMenu">
+        <ul>
+          <li class="MicrosoftE">Microsoft 365 for enterprise</li>
+          <li class="Products">Products<i class="fa-solid fa-angle-down"></i>
+            <div>
+              <ul class="Ul">
+                <li>For Home</li>
+                <li>For business</li>
+                <li>For enterprise</li>
+              </ul>
+            </div>
+          </li>
+          <li class="Solutions">Solutions
+            <i class="fa-solid fa-angle-down"></i>
+            <div>
+              <ul class="Ul">
+                <li>Cloud endpoints</li>
+                <li>Secure productivity</li>
+                <li>Forntline productivity</li>
+              </ul>
+            </div>
+          </li>
+          <li class="Support">Support<i class="fa-solid fa-angle-down"></i>
+            <div>
+              <ul class="Ul">
+                <li>For home</li>
+                <li>For business</li>
+                <li>For enterprise</li>
+              </ul>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div class="col-2 MicroBlock">
+        <i class="fa-solid fa-user"></i>
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </div>
+    </div>
+  </div>
+
+  <div class="container-fluid FirstComponent">
+    <div class="row">
+      <div class="col-12 FirstPage">
+        <div class="DataBox">
+          <div class="LittleLine">
+            MICROSOFT 365 FOR ENTERPRISE
+          </div>
+          <div class="Line">
+            Become an AI-powered organization
+          </div>
+          <div class="ManyLines">
+            Empower your teams to drive better business results with Microsoft 365. Then supercharge it with Microsoft
+            365 Copilot, your AI assistant for work.
+          </div>
+          <div class="Btns">
+            <div class="Plans">
+              See plans and pricing
+            </div>
+            <div class="Contact">
+              Contact Sales
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container-fluid SecondComponent">
+    <div class="row">
+      <div class="col-12 Upper animate__animated" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+        <div class="Solu">
+          SOLUTIONS
+        </div>
+        <div class="Trans">
+          Transform the way your organization works
+        </div>
+      </div>
+
+      <div class="col-12 animate__animated">
+        <ul class="Or">
+          <li data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">Create secure foundation</li>
+          <li data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">Empower frontline workers</li>
+          <li data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">Enable a smart workplace</li>
+          <li data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">Future-proof flexible work</li>
+        </ul>
+      </div>
+
+      <div class="col-12 Acc animate__animated">
+
+        <div class="One" data-aos="fade-right" data-aos-duration="1000" data-aos-delay="200">
+          <div class="Name">Supercharge productivity</div>
+          <div class="Line1">
+            Find what you need, get clarity fast, and stay on top of your day with an AI assistant for work.
+            <div class="Pic">
+              <img
+                src="https://media.licdn.com/dms/image/v2/D4D12AQG0WFTWkHoSTA/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1733522360627?e=2147483647&v=beta&t=fee6HA9RCN5YDJQ6m1024lFcFiUeHS25anZwS3XHbEM"
+                alt="">
+            </div>
+          </div>
+        </div>
+
+        <div class="Two" data-aos="fade-right" data-aos-duration="1000" data-aos-delay="200">
+          <div class="Name"> Amplify Creativity</div>
+          <div class="Line1">
+            Use Copilot to jump-start the creative process by creating first drafts in Word, PowerPoint, and other apps.
+            <div class="Pic">
+              <img
+                src="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/hero-image-337185?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=2000&hei=1126&qlt=100&fit=constrain"
+                alt="">
+            </div>
+          </div>
+        </div>
+
+        <div class="Tree" data-aos="fade-right" data-aos-duration="1000" data-aos-delay="200">
+          <div class="Name">Customize with agents</div>
+          <div class="Line1">
+            Create Copilot agents that can access data in Microsoft 365 or connect to external business applications.
+            <div class="Pic">
+              <img src="https://pub-f8c0307ce82b4885975558b04e13a858.r2.dev/2024/10/OMB-Copilot-Innovation-Hero.png"
+                alt="">
+            </div>
+          </div>
+        </div>
+
+        <div class="Four" data-aos="fade-right" data-aos-duration="1000" data-aos-delay="200">
+          <div class="Name">Measure impact</div>
+          <div class="Line1">
+            Understand Copilot readiness, usage, and adoption with Microsoft Copilot Dashboard powered by Microsoft
+            Viva.
+            <div class="Pic">
+              <img
+                src="https://cdn.prod.website-files.com/62ada8f99cbcc2cb6021eaf7/6410cecc31f5ba7c2847e494_Improve%20Employee%20Connectivity%20With%20Microsoft%20365.webp"
+                alt="">
+            </div>
+          </div>
+        </div>
+
+        <div class="Five" data-aos="fade-right" data-aos-duration="1000" data-aos-delay="200">
+          <div class="Name">Secure and protect</div>
+          <div class="Line1">
+            Copilot inherits the security, compliance, identity, and privacy policies you’ve set up in Microsoft 365.
+            <div class="Pic">
+              <img
+                src="https://media.licdn.com/dms/image/v2/D5612AQEdesT7BVdYuw/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1661143147320?e=2147483647&v=beta&t=SBbhEVpnpcFy2rfeaDTS4yiNhZiz4xo4Z2X_ROkLbJY"
+                alt="">
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="container-fluid ThirdComponent" style="overflow-x: hidden;">
+    <div class="row">
+
+      <div class="col-12 Upper animate__animated" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+        <div class="Solu">
+          Featured news
+        </div>
+        <div class="Trans">
+          Discover what’s happening with Microsoft 365
+        </div>
+      </div>
+
+      <div class="col-12 FrameCards">
+        <div class="cards" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+          <div class="FirstImA" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+
+          </div>
+          <div class="LittleBoy1">Blog</div>
+          <div class="HeadFirst" data-aos="fade-up" data-aos-duration="1100" data-aos-delay="200">
+            Explore the newest Microsoft 365 Copilot capabilities
+          </div>
+          <div class="InfoOne" data-aos="fade-up" data-aos-duration="1100" data-aos-delay="200">
+            Drive AI transformation across your business with the latest innovations announced at Ignite.
+          </div>
+          <div class="BtnOne">
+            Read the blog
+          </div>
+        </div>
+
+        <div class="cards" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+          <div class="SecondImA" data-aos="fade-right" data-aos-duration="1000" data-aos-delay="200">
+
+          </div>
+          <div class="LittleBoy2">Report</div>
+          <div class="HeadSecond" data-aos="fade-up" data-aos-duration="1100" data-aos-delay="200">
+            2024 Work Trend Index​: AI for work is here
+          </div>
+          <div class="InfoTwo" data-aos="fade-up" data-aos-duration="1100" data-aos-delay="200">
+            75% of knowledge workers around the world use generative AI at work. Are business leaders ready?
+          </div>
+          <div class="BtnTwo">
+            Read the blog
+          </div>
+        </div>
+
+        <div class="cards" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+          <div class="ThirdImA" data-aos="fade-right" data-aos-duration="1000" data-aos-delay="200">
+
+          </div>
+          <div class="LittleBoy3">best practices</div>
+          <div class="HeadThird" data-aos="fade-up" data-aos-duration="1100" data-aos-delay="200">
+            Jump-start your AI transformation
+          </div>
+          <div class="InfoThree" data-aos="fade-up" data-aos-duration="1100" data-aos-delay="200">Tap into expert
+            guidance—inspired by companies leading the way—to empower everyone in your organization with Microsoft 365
+            Copilot.
+          </div>
+          <div class="BtnThree">
+            Read the blog
+          </div>
+        </div>
+
+        <div class="cards" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+          <div class="FourthImA" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+
+          </div>
+          <div class="LittleBoy4">Report</div>
+          <div class="HeadFourth" data-aos="fade-up" data-aos-duration="1100" data-aos-delay="200">
+            Shifting tactics fuel surge in business email compromise
+          </div>
+          <div class="InfoFour" data-aos="fade-up" data-aos-duration="1100" data-aos-delay="200">Learn about the latest
+            security research and how to help strengthen your business’s protection against emerging cyberthreats.
+          </div>
+          <div class="BtnFour">
+            Read the blog
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container-fluid FourthComponent" style="overflow-x: hidden;">
+    <div class="row">
+      <div class="col-12 Upper animate__animated" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+        <div class="Solu">
+          What’s included
+        </div>
+        <div class="Trans">
+          Tools for employees and the frontline
+        </div>
+      </div>
+
+      <div class="LineSection col-12">
+        <ul class="List">
+          <li>Security</li>
+          <li>Productivity</li>
+          <li>AI</li>
+          <li>Performance</li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="AllBlocks col-12">
+          <div class="MicroDefend">
+            <div class="FullMD">
+              <div>
+                Microsoft Defender for Endpoint
+              </div>
+              <div>
+                Discover and help secure endpoint devices across your multiplatform enterprise.
+              </div>
+
+              <div>
+                Learn more
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+        <div class="col-12 Cards1 animate__animated">
+
+          <div class="DataCard" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+            <div class="Security" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <div class="MainText">
+              Defender for Identity
+            </div>
+            <div class="MainData">
+              Help protect your on-premises identities with cloud-powered intelligence.
+              Requires Microsoft 365 E5.
+            </div>
+            <div class="LM">
+              Learn more
+            </div>
+          </div>
+
+          <div class="DataCard" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+            <div class="Security" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <div class="MainText">
+              Defender for Identity
+            </div>
+            <div class="MainData">
+              Help protect your on-premises identities with cloud-powered intelligence.
+              Requires Microsoft 365 E5.
+            </div>
+            <div class="LM">
+              Learn more
+            </div>
+          </div>
+
+          <div class="DataCard" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+            <div class="Security" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <div class="MainText">
+              Defender for Identity
+            </div>
+            <div class="MainData">
+              Help protect your on-premises identities with cloud-powered intelligence.
+              Requires Microsoft 365 E5.
+            </div>
+            <div class="LM">
+              Learn more
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="FiveComponent" style="overflow-x: hidden;">
+    <div class="row">
+
+      <div class="col-12 Bo" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+        <div>
+          FEATURED PARTNER APPS
+        </div>
+        <div>
+          Transform your experience with powerful apps for your business
+        </div>
+        <div>
+          Get apps directly within Microsoft 365 to further streamline workflows and enhance collaboration, all in one
+          place.
+        </div>
+      </div>
+
+      <div class="col-12 Tools" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+        <div class="ToolCard">
+          <div class="First">
+            <div class="ImA" data-aos="fade-up" data-aos-duration="1100" data-aos-delay="200">
+              <img src="https://static-00.iconduck.com/assets.00/power-bi-icon-1536x2048-0xah5g2o.png" alt="">
+            </div>
+            <div class="Name">
+              <div>
+                Microsoft Corporation
+              </div>
+              <div>
+                Power BI
+              </div>
+            </div>
+          </div>
+
+          <div class="second">
+            Collaborate better with your data.
+          </div>
+
+          <div class="Three">
+            <div class="Star">
+              <i class="fa-solid fa-star"></i> 4.5 (113437)
+            </div>
+            <div class="LearnM">
+              Learn More >
+            </div>
+          </div>
+        </div>
+
+        <div class="ToolCard" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+          <div class="First">
+            <div class="ImA" data-aos="fade-up" data-aos-duration="1100" data-aos-delay="200">
+              <img
+                src="https://static.wikia.nocookie.net/windows/imagehttps://1000logos.net/wp-content/uploads/2023/11/Copilot-Logo.png"
+                alt="">
+            </div>
+            <div class="Name">
+              <div>
+                Microsoft Corporation
+              </div>
+              <div>
+                Copilot
+              </div>
+            </div>
+          </div>
+
+          <div class="second">
+            Your copilot for work
+          </div>
+
+          <div class="Three">
+            <div class="Star">
+              <i class="fa-solid fa-star"></i> 4.5 (113437)
+            </div>
+            <div class="LearnM">
+              Learn More >
+            </div>
+          </div>
+        </div>
+
+        <div class="ToolCard" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+          <div class="First">
+            <div class="ImA" data-aos="fade-up" data-aos-duration="1100" data-aos-delay="200">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Dropbox_Icon.svg/2202px-Dropbox_Icon.svg.png"
+                alt="">
+            </div>
+            <div class="Name">
+              <div>
+
+                Dropbox Inc.
+              </div>
+              <div>
+                Dropbox for Outlook
+              </div>
+            </div>
+          </div>
+
+          <div class="second">
+            Share files of any size, access them from any device, and keep everyone in sync.
+          </div>
+
+          <div class="Three">
+            <div class="Star">
+              <i class="fa-solid fa-star"></i> 4.5 (113437)
+            </div>
+            <div class="LearnM">
+              Learn More >
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+</body>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+  integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+
+</html>
